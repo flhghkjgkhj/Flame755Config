@@ -1,0 +1,44 @@
+* {
+font-family: "Gohufont 14 Nerd Font",sans-serif;
+font-size: 13px;
+font-weight: 600;
+color: #fdba008f;
+    margin-bottom: 0px;
+}
+window#waybar {
+    background:transparent;
+    color: #fdba008f;
+}
+
+.modules-center {
+    padding: 0px 10px;
+    background: rgb(0, 0, 0);;
+    border-radius: 16px;
+}
+.modules-right{
+    margin-right: 20px;
+    padding: 0px 10px;
+    background: rgb(0, 0, 0);;
+    border-radius: 16px;
+}
+
+.modules-left{
+    margin-left: 10px;
+    padding: 0px 10px;
+    background: rgb(0, 0, 0);;
+    border-radius: 16px;
+}
+
+
+tooltip {
+background: #0000008b;
+border: 1px solid #fdba008f;
+border-radius: 16px;
+}
+
+#workspaces button {
+    border-radius: 16px;
+    margin: 0px 1px;
+    transition: all 1.2s ease-in-out;
+}
+

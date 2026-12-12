@@ -1,0 +1,71 @@
+{
+//Spacing and positioning    
+"position":"top",
+"layer":"overlay",
+"spacing": 10,
+"height": 20,
+"margin-top": 10,
+"margin-bottom": 0,
+
+//modules
+"modules-left":[
+"hyprland/workspaces",
+"wlr/taskbar",
+"tray"
+],
+
+"modules-center":[
+"custom/clock",
+"custom/timer"
+],
+
+"modules-right":[
+"cpu",
+"memory",
+"pulseaudio"
+],
+
+
+
+//custom modules
+"memory":{
+"interval":1,
+"format":"󰍛 {}%"
+},
+
+"cpu":{
+"format":"  {}%",
+"interval":2,
+"tooltip": true,
+"tooltip-format": "navg Frequency: {avg_frequency} GHz"
+},
+"wlr/taskbar": {
+    "format" : "{icon} ",
+    "icon-theme" : "Numix-Circle",
+    "icon-size": 20,
+    "spacing": 10,
+    "tooltip-format": "{title}",
+    "on-click": "close",
+    "show-passive-items": true,
+    "reverse-direction": true
+},
+
+"custom/clock": {
+    "exec": " date +'  %b %d  %I:%M %p'",
+    "interval": 10,
+    "tooltip": true
+},
+
+"custom/timer": {
+    "exec": "~/.config/waybar/scripts/timer.sh",
+    "return-type": "json",
+    "format": "{}",
+    "on-click": "~/.config/waybar/scripts/timer.sh click",
+    "on-click-right": "~/.config/waybar/scripts/timer.sh right",
+    "on-click-middle": "~/.config/waybar/scripts/timer.sh middle",
+    "on-scroll-up": "~/.config/waybar/scripts/timer.sh down",
+    "on-scroll-down": "~/.config/waybar/scripts/timer.sh up",
+    "tooltip": true,
+    "escape": true
+}
+}
